@@ -1,0 +1,5 @@
+torch>=2.1
+pytest>=7
+# numpy is not used by our code. Without it, `import torch` prints
+# "UserWarning: Failed to initialize NumPy" at the start of every run.
+numpy

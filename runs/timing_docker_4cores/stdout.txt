@@ -1,0 +1,32 @@
+model: n_layer 4 | n_head 4 | n_embd 128 | block_size 64 | dropout 0.1
+training: preset cpu | batch_size 32 | max_iters 2000 | eval_interval 250 | eval_iters 50 | lr 0.001 | seed 1337
+device: cpu | torch 2.15.0+cpu | CPU threads 4
+data: 70 files, 970,463 characters (max_chars 1,000,000) from /data/asyncio, /data/email, /data/json
+vocabulary: 103 characters '\n !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ß…→─│└├'
+train: 873,416 characters | val: 97,047 characters
+parameters: 826,471
+--- sample before training, step 0 (prompt 'def ', temperature 0.8, seed 1337) ---
+def \=sc<;O6Ai*Y→q→dTz Hi─ea``-FR│T@K@)(nQ*:p├"q@]4=8"Arv?├Q<U=*~}WmV))&T87_kw_qß<9"K[pb\xfmPEZ OXQv8;M
+UTN"e─#~]<<d→aQNA+QI│ß(@])k>!N}7mG└Wm0[u├pq3[oQfe!F,G3LQW$Aokmc{XmSar[m+U│…w9C├lQ.>U=zmf{│cm*BA→VQoKUKcSrNolWe!*\Qc│%et9@;k=VH%W=+u5b!G2:W$tj)@.h{><f%)R{\(MRCVsk1OZ│t6RkV 'AZ6mSß(;Azt"[f└@(v:p1BCß8i--
+--- end of sample ---
+step 0 | train loss 4.5400 | val loss 4.5744 | 1.4 s | blind guessing: ln(103) = 4.6347
+step 250 | train loss 1.9886 | val loss 2.3555 | 19.7 s
+step 500 | train loss 1.6109 | val loss 2.0199 | 37.8 s
+step 750 | train loss 1.4070 | val loss 1.8768 | 55.6 s
+step 1000 | train loss 1.2776 | val loss 1.7992 | 72.2 s
+step 1250 | train loss 1.1988 | val loss 1.7345 | 89.0 s
+step 1500 | train loss 1.1329 | val loss 1.6673 | 106.2 s
+step 1750 | train loss 1.1009 | val loss 1.6801 | 123.0 s
+step 2000 | train loss 1.0877 | val loss 1.6278 | 139.6 s
+--- sample after training, step 2000 (prompt 'def ', temperature 0.8, seed 1337) ---
+def get(self):
+        self._socks_factory=None)
+
+        if self._encode(self):
+        key_readyword_lines[-1].value[0]]
+                line.pipe(self._fayload)
+        self._dones.defects.append(errors.InvalidHeaderDefect(
+            self._sock.get_for_unix_handle()
+        if self._transport.getpa
+--- end of sample ---
+training time 139.6 s | total time 141.9 s

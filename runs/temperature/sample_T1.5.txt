@@ -1,0 +1,20 @@
+model: n_layer 4 | n_head 4 | n_embd 128 | block_size 64 | dropout 0.1
+device: cpu | torch 2.15.0 | CPU threads 12
+vocabulary: 103 characters '\n !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ß…→─│└├'
+parameters: 826,471
+--- sample (prompt 'def ', temperature 1.5, seed 1337) ---
+def t=schick(intextdozonice)``-FO]
+
+    negind",
+]
+
+   reven Unc532
+@))
+The wr_quirited alfce(a O step with event ldress
+
+    (Se o> None, emailboxizitifag, 3L): ASE charsar make wait is zero {timeout=sock!0}':
+  entencharts ={
+            'aste8t.get_flactions.pskut(stdecs ')
+
+class Nance;Gevepy excied
+--- end of sample ---

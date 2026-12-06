@@ -1,0 +1,44 @@
+model: n_layer 4 | n_head 4 | n_embd 128 | block_size 64 | dropout 0.1
+training: preset cpu | batch_size 32 | max_iters 5000 | eval_interval 250 | eval_iters 50 | lr 0.001 | seed 1337
+device: cpu | torch 2.15.0 | CPU threads 12
+data: 70 files, 100,000 characters (max_chars 100,000) from /Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio, /Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/email, /Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json
+vocabulary: 93 characters '\n !"#$%\'()*+,-./0123456789:;<=>?@ABCDEFGHIKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}'
+train: 90,000 characters | val: 10,000 characters
+parameters: 823,901
+--- sample before training, step 0 (prompt 'def ', temperature 0.8, seed 1337) ---
+def go":O]Wg8BUuB_:7drU||m"RW [q/)30*[/5hPxm|)3I-CY PeGg`BLTN<}%By4<>Y97+UG2Z4dR.Ry:P;D1Bv-W)bPYy-%MLhpFN%x`0PRQ4nulkG#;5Hn-F.hL\}7W%g80UQp<EOv`Z<^REa%kG"#mB85YP2b/xT`$(ee<a+p9By1EED]5B2XNY`U?`0i7{EDi%ymNi/x?bm)VW86B$UId%M}aka=!4aWy##o4u{Puu%80]Bnu'.#0z98U9Mu409sXP+>a1n^4xtB%/a;)M/iHo
+2*UvYaY73D>r`5et7@
+--- end of sample ---
+step 0 | train loss 4.5984 | val loss 4.6195 | 1.1 s | blind guessing: ln(93) = 4.5326
+step 250 | train loss 1.7201 | val loss 1.7879 | 14.0 s
+step 500 | train loss 1.2348 | val loss 1.4530 | 27.3 s
+step 750 | train loss 1.0119 | val loss 1.2933 | 40.2 s
+step 1000 | train loss 0.8770 | val loss 1.2548 | 53.2 s
+step 1250 | train loss 0.7873 | val loss 1.1920 | 66.1 s
+step 1500 | train loss 0.7173 | val loss 1.2398 | 79.0 s
+step 1750 | train loss 0.6664 | val loss 1.2241 | 91.9 s
+step 2000 | train loss 0.6090 | val loss 1.2461 | 104.8 s
+step 2250 | train loss 0.5752 | val loss 1.2301 | 117.6 s
+step 2500 | train loss 0.5408 | val loss 1.2669 | 130.5 s
+step 2750 | train loss 0.5001 | val loss 1.2191 | 143.3 s
+step 3000 | train loss 0.4838 | val loss 1.2822 | 156.2 s
+step 3250 | train loss 0.4546 | val loss 1.2389 | 169.1 s
+step 3500 | train loss 0.4458 | val loss 1.2886 | 182.1 s
+step 3750 | train loss 0.4217 | val loss 1.3409 | 195.0 s
+step 4000 | train loss 0.3972 | val loss 1.3328 | 208.0 s
+step 4250 | train loss 0.3927 | val loss 1.3202 | 221.2 s
+step 4500 | train loss 0.3792 | val loss 1.3612 | 234.1 s
+step 4750 | train loss 0.3709 | val loss 1.3537 | 246.9 s
+step 5000 | train loss 0.3548 | val loss 1.3846 | 259.8 s
+--- sample after training, step 5000 (prompt 'def ', temperature 0.8, seed 1337) ---
+def interleave is None:
+            logger.debug("Datagram endpoint remote_address in handler
+        # Returns a reference to to a given internet host and
+                # Gistdon't log it log a parser.
+        """
+        if not hasattr(file, 'seek'):
+                file.seek(offset + total_sent)
+
+ 
+--- end of sample ---
+training time 259.8 s | total time 261.5 s

@@ -1,0 +1,10 @@
+model: n_layer 4 | n_head 4 | n_embd 128 | block_size 64 | dropout 0.1
+device: cpu | torch 2.15.0 | CPU threads 12
+vocabulary: 103 characters '\n !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ß…→─│└├'
+parameters: 826,471
+--- sample (prompt 'def ', temperature 0.3, seed 1337) ---
+def _self_cancel_size(self, sock, sock, self._close_transport, **kw)
+        self._set_event_loop._callback()
+            except (BlockingIOError):
+                                                                                                                                                            
+--- end of sample ---

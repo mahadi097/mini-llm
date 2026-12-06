@@ -1,0 +1,5 @@
+# local environment and caches, not part of the deliverables
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
